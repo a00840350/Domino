@@ -211,7 +211,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &82315467
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2730,7 +2730,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 975264753}
   m_Direction: 2
   m_Value: 0
-  m_Size: 1
+  m_Size: 0.99992204
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -2895,7 +2895,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.0009980169}
+  m_AnchoredPosition: {x: 0, y: 0.000013935497}
   m_SizeDelta: {x: 0, y: 300}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1897289974
@@ -3438,21 +3438,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: DominoTile
       objectReference: {fileID: 0}
+    - target: {fileID: 719506536832069609, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2218306206542654529, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2218306206542654529, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2218306206542654529, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 53.415
       objectReference: {fileID: 0}
     - target: {fileID: 2218306206542654529, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -50
       objectReference: {fileID: 0}
     - target: {fileID: 7378469540527114250, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_Pivot.x
@@ -3536,19 +3540,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8983592082554823943, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8983592082554823943, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8983592082554823943, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 158.6
       objectReference: {fileID: 0}
     - target: {fileID: 8983592082554823943, guid: 4987f669cdf6f894baa13d78218f4f15, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
